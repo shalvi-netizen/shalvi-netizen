@@ -1,0 +1,200 @@
+{
+  "username": "shalvi-netizen",
+  "name": "Saleha Hassan Alvi",
+  "accent": "#f4a6c0",
+  "roles": [
+    "Business analyst",
+    "Product analyst",
+    "Data / ML builder",
+    "Hackathon builder"
+  ],
+  "chips": [
+    "@shalvi-netizen",
+    "Boston, MA",
+    "BU Questrom MSBA"
+  ],
+  "headlines": [
+    "I turn messy data into decisions people can act on.",
+    "My H&M model's top 10% of picks caught 44.8% of next-month revenue.",
+    "I tested whether F1's budget cap really levelled the field.",
+    "From finance and marketing in Lahore to analytics in Boston."
+  ],
+  "about": "Business analytics student at BU Questrom with a BBA (Honors) in Finance and Marketing from Lahore School of Economics. I like questions that sit between data and product: testing whether a policy worked, or turning user feedback into a better product.",
+  "now": "studying machine learning and building at hackathons.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "saleha-hassan-alvi",
+      "url": "https://www.linkedin.com/in/saleha-hassan-alvi"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "shalvi@bu.edu",
+      "url": "mailto:shalvi@bu.edu"
+    },
+    {
+      "kind": "guides",
+      "label": "Projects",
+      "handle": "all my projects",
+      "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "Sephora Skincare Analytics",
+      "url": "https://ba777-a05-sephora-skincare.vercel.app",
+      "description": "How price, ingredients and features shape skincare ratings, with a live Tableau site.",
+      "language": "SQL + Tableau",
+      "language_color": "#e38c00"
+    },
+    {
+      "repo": "H&M Spend Prediction",
+      "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/HM-Spend-Prediction",
+      "description": "Predicts each customer's 30-day spend; the top 10% captures 44.8% of revenue.",
+      "language": "Python \u00b7 LightGBM",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "F1 Cost Cap Analysis",
+      "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/F1-Cost-Cap-Analysis",
+      "description": "Did F1's 2021 budget cap level the field? 16 seasons, tested with Welch t-tests.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    },
+    {
+      "repo": "Finger Paint & Ink Dojo",
+      "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/Finger-Paint-Ink-Dojo",
+      "description": "Paint in the air: a webcam tracks your hands (or whole body) as you draw.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "open_to_work": {
+    "title": "Summer 2027 internships: business, product & strategy analyst",
+    "where": "Boston \u00b7 New York \u00b7 Austin",
+    "when": "open to relocating"
+  },
+  "skill_groups": [
+    [
+      "Analysis",
+      [
+        "Python",
+        "pandas",
+        "SQL",
+        "BigQuery",
+        "Excel",
+        "Stata"
+      ]
+    ],
+    [
+      "Machine learning",
+      [
+        "scikit-learn",
+        "LightGBM",
+        "XGBoost"
+      ]
+    ],
+    [
+      "Visualize & build",
+      [
+        "Tableau",
+        "n8n",
+        "TypeScript",
+        "Canva"
+      ]
+    ]
+  ],
+  "experience": [
+    {
+      "when": "Sep\u2013Dec 2025",
+      "role": "Teaching Assistant",
+      "where": "Lahore School of Economics",
+      "did": "Supported students through coursework and assessments",
+      "metric": "40+",
+      "metric_label": "students"
+    },
+    {
+      "when": "Jun\u2013Aug 2025",
+      "role": "Business Strategy Associate",
+      "where": "Edlytica",
+      "did": "Ran 2 Gen Z focus groups and wrote 2 partnership proposals",
+      "metric": "35",
+      "metric_label": "customers' feedback analysed"
+    },
+    {
+      "when": "Jan\u2013Jun 2025",
+      "role": "Marketing Head",
+      "where": "LSE Finance & Investment Society",
+      "did": "Led the society's marketing and social presence",
+      "metric": "+45%",
+      "metric_label": "engagement"
+    },
+    {
+      "when": "Jul\u2013Aug 2024",
+      "role": "Marketing Intern",
+      "where": "Colleges Pro",
+      "did": "Made promo reels and ran event logistics",
+      "metric": "8",
+      "metric_label": "promo reels"
+    },
+    {
+      "when": "Jul\u2013Sep 2023",
+      "role": "Teaching Volunteer",
+      "where": "AIESEC in Gaziantep, Turkey",
+      "did": "Taught abroad with AIESEC's global volunteer programme",
+      "metric": "Turkey",
+      "metric_label": "abroad"
+    }
+  ],
+  "education": [
+    {
+      "when": "May 2026",
+      "what": "BBA (Honors), Finance & Marketing",
+      "where": "Lahore School of Economics"
+    },
+    {
+      "when": "Jan 2028",
+      "what": "M.S. Business Analytics",
+      "where": "BU Questrom, expected"
+    }
+  ],
+  "garden": {
+    "greeting": "Hi! Come see what I've grown.",
+    "tagline": "Business and product analyst in Boston",
+    "about": "I study business analytics at BU Questrom after a BBA in finance and marketing from Lahore. I like turning messy data and customer feedback into decisions a team can act on.",
+    "status": "Open to Summer 2027 internships",
+    "projects": [
+      {
+        "name": "Sephora Skincare Analytics",
+        "url": "https://ba777-a05-sephora-skincare.vercel.app",
+        "result": "Live site",
+        "result_label": "how price and ingredients shape ratings",
+        "tools": "SQL, BigQuery, Tableau"
+      },
+      {
+        "name": "H&M Spend Prediction",
+        "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/HM-Spend-Prediction",
+        "result": "44.8%",
+        "result_label": "of next-month revenue in my top 10% of picks",
+        "tools": "Python, LightGBM"
+      },
+      {
+        "name": "F1 Cost Cap Analysis",
+        "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/F1-Cost-Cap-Analysis",
+        "result": "16 seasons",
+        "result_label": "tested: did the budget cap level the field?",
+        "tools": "pandas, SciPy"
+      },
+      {
+        "name": "Finger Paint & Ink Dojo",
+        "url": "https://github.com/shalvi-netizen/Saleha-Hassan-Alvi-Projects/tree/main/Finger-Paint-Ink-Dojo",
+        "result": "Paint in the air",
+        "result_label": "a webcam tracks your hands as you draw",
+        "tools": "TypeScript, MediaPipe"
+      }
+    ]
+  }
+}
